@@ -1,0 +1,1 @@
+## COVID Chart 7: Scatter Pre-pandemic Happiness vs Impact

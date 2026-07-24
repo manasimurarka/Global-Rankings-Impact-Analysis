@@ -1,0 +1,1 @@
+## Insight 7: Happiness vs Wealth Gap

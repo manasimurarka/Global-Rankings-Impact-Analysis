@@ -1,0 +1,1 @@
+## Insight 4: COVID-19 Metric Volatility

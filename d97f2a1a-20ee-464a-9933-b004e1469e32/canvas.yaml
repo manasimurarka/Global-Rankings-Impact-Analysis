@@ -1,0 +1,1185 @@
+id: d97f2a1a-20ee-464a-9933-b004e1469e32
+name: Global Rankings Impact Analysis
+project_id: edcb50a3-a87f-404f-815b-15877fbcabbe
+global_imports: []
+python_global_imports: ''
+r_global_imports: ''
+requirements: []
+linux_packages: []
+environment_variables: []
+is_public: true
+organization_id: 6155b572-9175-4638-914c-65baae4a4b4f
+layers:
+- blocks:
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Markdown section header introducing analysis of how post-Soviet countries
+      have surged or declined in performance trajectories.
+    height: 1000
+    id: 01d00714-b7dc-47d2-b418-af01afda285f
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Insight 6 Post-Soviet Surge and Decliners Trajectories
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 50400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Visualizes GDP-to-HDI decoupling across 217 countries, revealing
+      which nations overperform (high development despite lower wealth) or underperform
+      (high GDP but lower development). Color-coded scatter plot by decoupling gap
+      & region.
+    height: 1000
+    id: 039cbb2b-b3ca-4c9b-b51c-b8db1f63af17
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Insight 2 GDP HDI Decoupling
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 20400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Markdown section header introducing analysis of most improved performers
+      segmented by region and tier.
+    height: 1000
+    id: 067e2276-3fe6-41f1-a925-99645d097764
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Most Improved Regional and Tier Analysis
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 2000
+    y: 12800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Analyzes improvement trends for 48 African countries (2000\u2013\
+      2026) across 11 socio-economic indicators (happiness, hunger, HDI, GDP, life\
+      \ expectancy, corruption, democracy, inequality, press freedom, peace, environment).\
+      \ Computes composite improvement scores and ranks countries by progress; identifies\
+      \ Ethiopia as most improved (+13.0) and Congo as most declined (\u221212.2)."
+    height: 1000
+    id: 090faa49-9ab5-413a-9c15-b582ea2b7b0a
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Africa Most Improved Data and Computation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 14400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates an interactive world map visualizing countries' composite\
+      \ ranking improvements across 5 key development metrics (GDP, HDI, happiness,\
+      \ life expectancy, inequality) from 2000\u20132026. Green indicates improvement;\
+      \ red indicates decline. Maps 162 countries with scores ranging from -34.6 to\
+      \ +54.2."
+    height: 1000
+    id: 0aceb6e3-4fcc-42fc-be61-f3e0692b2b09
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Insight 1 World Mobility Map
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 17400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Generates an interactive heatmap showing how the top 20 crisis-impacted
+      countries' rankings changed across 5 key metrics (GDP, Happiness, Development,
+      Corruption, Democracy) between 2007 and 2009, with green indicating improvements
+      and red indicating declines.
+    height: 1000
+    id: 157a7038-e7e9-4ada-a191-5cc6d3c3c727
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Chart 2 \u2013 Heatmap Rank Change (2009 vs 2007)"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 1400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Analyzes global pandemic impact (2020-2021) across five development
+      metrics (happiness, life expectancy, HDI, peace, corruption) by computing composite
+      impact scores, identifying most-affected and resilient countries, and comparing
+      effects across economic tiers and regions.
+    height: 1000
+    id: 1b8933f0-620c-4c21-a208-b17abc2cb2af
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: COVID Impact Analysis
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 1400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates an interactive choropleth map visualizing how 150 countries\
+      \ recovered from the 2008 financial crisis by 2014, classifying each by GDP\
+      \ rank status: improved, resilient, recovered post-crisis, or unrecovered\u2014\
+      highlighting that 75% of hit countries had not restored their pre-crisis economic\
+      \ ranking."
+    height: 1000
+    id: 1d13aa32-3303-405f-a00d-b47832982991
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Insight 3 2008 Financial Crisis Recovery Map
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 23400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header introducing charts 5-7 that highlight the most improved
+      metrics or performers.
+    height: 1000
+    id: 23e81987-be82-4fad-945b-fe25b40cbfd6
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Most Improved Charts 5 to 7
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 6000
+    y: 12800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates five interactive visualizations analyzing African countries'\
+      \ improvements across 11 global metrics (2000\u20132026): Top/Bottom performers\
+      \ by composite score, rank change heatmap, multi-metric trajectory lines for\
+      \ top improvers, economic tier breakdown, and geographic choropleth map. Highlights\
+      \ crisis/pandemic impacts and compares development progress across income tiers."
+    height: 1000
+    id: 2777e848-9356-441e-a5c2-660770b24db2
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Africa Most Improved Visualizations
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 14400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Compares 217 countries' happiness and wealth rankings to identify
+      divergences. Creates a diverging bar chart showing which nations are happier
+      (like Estonia +47) or wealthier than their GDP predicts, with regional color
+      coding and annotations for extremes like Singapore and Costa Rica.
+    height: 1000
+    id: 2a08ddd1-1dd9-42ac-80ed-aad07c471ef0
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Insight 7 Happiness vs Wealth Gap
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 35400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: 'Compares COVID-19 pandemic impact across 217 countries using composite
+      scores across health, happiness, and development metrics. Creates two interactive
+      bar charts: one showing 20 most-impacted countries (worsened since 2019) and
+      one showing 20 most-resilient countries, color-coded by region for easy geographic
+      comparison.'
+    height: 1000
+    id: 304e0c75-d135-419d-846d-b25bff5d4042
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: COVID Charts 1-2 Impact and Resilience Bar Charts
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 1400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header introducing COVID-19 impact and resilience visualizations
+      using bar charts for comparative analysis across metrics or geographies.
+    height: 1000
+    id: 38ea2a40-07c6-4762-9e42-e0c90436e9eb
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD COVID Charts 1-2 Impact and Resilience Bar Charts
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 4000
+    y: 2800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates an interactive donut chart visualizing economic recovery\
+      \ timelines across the 30 most-impacted countries, categorized by how quickly\
+      \ they recovered GDP per capita to 2007 baseline levels (\u22641yr, \u22643yr,\
+      \ \u22645yr, or no recovery)."
+    height: 1000
+    id: 3a5a0bfb-ed49-43ce-a357-b83c984de499
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Chart 3 \u2013 Recovery Donut Chart"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 2800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Analyzes 48 African countries' ranking improvements across 5 development\
+      \ metrics (GDP per capita, HDI, happiness, life expectancy, Gini) from 2000\u2013\
+      2026. Classifies countries as strong/moderate improvers or decliners, then visualizes\
+      \ results with a horizontal bar chart and choropleth map, showing Africa's overall\
+      \ decline vs. global trends."
+    height: 1000
+    id: 40501c65-07d2-4be6-837d-3589f5196e63
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Insight 5 Africas Development Bifurcation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 29400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Markdown section header introducing the "Africa Most Improved" analysis
+      focusing on data sources and computational methods used in the analysis.
+    height: 1000
+    id: 4417e58c-5438-499f-9769-72e64a63f695
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Africa Most Improved Data and Computation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 56400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Creates a 3-panel interactive world map visualization comparing 2019
+      global rankings for Human Development, Happiness, and GDP Per Capita using a
+      red-yellow-green color scale.
+    height: 1000
+    id: 4485c824-b88f-4005-8d1a-5f51bc681d6f
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Map 4 \u2013 2019 Comparison (Static 1\xD73)"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 7200
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header introducing an analysis of the relationship between
+      happiness levels and wealth inequality disparities.
+    height: 1000
+    id: 53e49343-f957-486a-854a-8b0b76190c76
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Insight 7 Happiness vs Wealth Gap
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 53400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Visualizes composite country rankings (GDP, HDI, happiness, life\
+      \ expectancy) from 2000\u20132026 for 6 post-Soviet improvers and 3 notable\
+      \ decliners, highlighting 2008 financial crisis and COVID-19 impact."
+    height: 1000
+    id: 5e1998da-e981-4c9e-ab29-427d4037bf22
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Insight 6 Post-Soviet Surge and Decliners Trajectories
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 32400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header introducing a key insight about the divergent development
+      paths and economic trajectories across African nations and regions.
+    height: 1000
+    id: 64bb306b-364e-4bd7-9ebd-b6565a217901
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Insight 5 Africas Development Bifurcation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 47400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Creates a horizontal bar chart ranking the top 20 countries by composite
+      crisis impact score during the 2008 financial crisis, with bars color-coded
+      by region and impact values labeled on each bar.
+    height: 1000
+    id: 65de6fb6-cbbf-4ab8-ae0c-1b7fc7d16119
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Chart 1 \u2013 Top 20 Bar Chart by Crisis Impact"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 0
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Analyzes regional and income-tier performance improvements by comparing
+      average composite gains across regions and economic tiers, testing if lower-income
+      countries improve faster, and breaking down metric-specific gains by tier and
+      region.
+    height: 1000
+    id: 6a4c85d9-b5a0-43cd-a58f-b1157062bec9
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Most Improved Regional and Tier Analysis
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 11400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Markdown header for COVID Chart 7 visualization comparing pre-pandemic
+      happiness levels against pandemic impact.
+    height: 1000
+    id: 6e397265-5d39-45ec-b548-049440769d89
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD COVID Chart 7 Scatter Pre-pandemic Happiness vs Impact
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 12000
+    y: 5600
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Analyzes COVID-19's impact on global wellbeing metrics (happiness,
+      life expectancy, human development, peace, corruption) across income tiers in
+      2020-2021. Calculates volatility using mean absolute deviations and visualizes
+      metric fluctuations by income level.
+    height: 1000
+    id: 731a9dac-5070-4017-a9cc-2effc0df01b0
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Insight 4 COVID-19 Metric Volatility
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 26400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates an animated choropleth map visualizing Human Development\
+      \ Rank across countries from 2000\u20132026. Features play/pause controls and\
+      \ year slider for interactive exploration of global development trends over\
+      \ time."
+    height: 1000
+    id: 7630bba3-cc87-4621-8eb9-5c5811d503ea
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Map 1 \u2013 Human Development Rank (Animated)"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 3000
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Loads global country rankings dataset (5,859 records, 217 countries,
+      2000-2026) and maps country names to ISO 3-letter codes. Successfully maps 171
+      countries; reports 46 unmapped entries and 1,242 null ISO codes for data integration.
+    height: 1000
+    id: 7abe04fc-ea1c-4f99-81db-75763c75fe49
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Data Loading & ISO Mapping
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 3000
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Generates key findings on country improvement trends 2000\u2013\
+      2026, analyzing composite rank gains across 11 metrics. Identifies top/bottom\
+      \ improvers by country & region, tests economic tier catch-up hypothesis, and\
+      \ highlights which metrics globally improved most."
+    height: 1000
+    id: 7f04bc63-d742-4046-9bee-a667311cb489
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Most Improved Key Findings
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 8000
+    y: 11400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header for a COVID-19 heatmap visualization showing rank
+      changes across geographic regions or metrics over time.
+    height: 1000
+    id: 7fbe0cb2-9727-4d38-b4db-ebdd93b0cd56
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD COVID Chart 3 Heatmap Rank Changes
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 6000
+    y: 9800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Markdown section header that introduces the key findings related
+      to most improved metrics or performance highlights.
+    height: 1000
+    id: 801aca45-e33b-4ae0-9121-788ee17142eb
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Most Improved Key Findings
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 8000
+    y: 12800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Markdown section header for COVID trend line charts (Charts 4-5),
+      used to organize and label visualization content.
+    height: 1000
+    id: 86d2ad4b-f404-44b2-a2c3-2e7289c97e75
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD COVID Charts 4-5 Trend Line Charts
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 8000
+    y: 5600
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Analyzes COVID-19 pandemic impact on 217 countries across 5 global
+      metrics (happiness, life expectancy, human development, peace, corruption).
+      Identifies most-impacted and resilient countries, compares outcomes by region
+      and income tier, and tracks recovery progress through 2023 versus 2019 baseline.
+    height: 1000
+    id: 99ea03f9-19c0-4d9d-bfe5-50a72f6c3e9b
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: COVID Key Findings
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 14000
+    y: 4200
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header for loading data and calculating performance improvements
+      across metrics to identify the most improved items.
+    height: 1000
+    id: 9e366407-61c5-4b49-a9ba-0eae0a622ca6
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Most Improved Data Loading and Improvement Computation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 44400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Displays visualizations highlighting Africa's most improved countries
+      based on key metrics or performance indicators.
+    height: 1000
+    id: 9e83398e-b3bb-47bb-aa5a-65dbd9fbdb83
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Africa Most Improved Visualizations
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 2000
+    y: 15800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Loads global country rankings dataset (2000\u20132026) and displays\
+      \ shape, columns, year range, and sample rows to understand data structure before\
+      \ analysis."
+    height: 1000
+    id: a4c16a39-7850-4825-b6ce-b7c81cf767eb
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Load & Explore Data
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 0
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Creates a grouped bar chart comparing pandemic impact across 5 wellbeing
+      metrics (Happiness, Life Expectancy, Human Dev, Peace, Corruption) by region,
+      sorted by composite impact. South America shows the worst overall impact (+2.43
+      rank change).
+    height: 1000
+    id: ac70ce1f-fe50-45f5-9df8-f2abcbe78397
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: COVID Chart 6 Regional Summary
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 10000
+    y: 4200
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header introducing a world mobility map visualization or
+      analysis. Sets up the first key insight in a multi-part analysis or dashboard.
+    height: 1000
+    id: acc21ac5-501f-441c-9db4-f24ab69b3704
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Insight 1 World Mobility Map
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 59400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Categorizes economic recovery speed for crisis-impacted countries\
+      \ based on GDP rank trajectories (2007\u20132014) and identifies key insights:\
+      \ hardest-hit regions, recovery distribution, countries with no recovery by\
+      \ 2014, and fastest-bouncing economies from the top 30 most affected nations."
+    height: 1000
+    id: ae971e50-b6a9-47d2-b32b-b8d79a754e65
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Classify Recovery & Key Findings
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 0
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates an animated choropleth map visualizing GDP per capita rankings\
+      \ across countries from 2000\u20132026, with play/pause controls and a year\
+      \ slider for temporal exploration."
+    height: 1000
+    id: b17e5564-a741-4cce-92d1-a3a41f66fd62
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Map 3 \u2013 GDP Per Capita Rank (Animated)"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 5800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header introducing analysis of COVID-19 metric fluctuations
+      and volatility patterns.
+    height: 1000
+    id: bdc1b917-51f3-43ce-bd30-b3639877c4be
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Insight 4 COVID-19 Metric Volatility
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 38400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Creates a horizontal bar chart comparing average crisis impact scores
+      across global regions with error bars, color-coded by region, and sample sizes.
+      Shows which regions were hardest hit by the 2008 Financial Crisis.
+    height: 1000
+    id: bf00cc94-40a6-4f56-903b-adbf4c73fc5d
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Chart 5 \u2013 Regional Impact Bar Chart"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 7000
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates 3 Plotly visualizations analyzing global development improvements\
+      \ 2000\u20132026: Chart 5 shows regional average improvement by metric (grouped\
+      \ bars); Chart 6 scatter-plots countries by income tier vs. composite improvement\
+      \ score to assess if poorer nations caught up; Chart 7 traces rank trajectories\
+      \ of the top 10 most-improved countries with crisis/pandemic markers."
+    height: 1000
+    id: c23cd2a4-ce63-4674-8822-ad11a1d1f8ef
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Most Improved Charts 5 to 7
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 11400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Section header displaying the "Most Improved" category with charts
+      1 through 4.
+    height: 1000
+    id: c2f429ec-797a-4b57-adbe-c1092912a16d
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Most Improved Charts 1 to 4
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 4000
+    y: 12800
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Displays a markdown section header for the third insight about economic
+      recovery patterns following the 2008 financial crisis, used as a content divider
+      or topic introduction.
+    height: 1000
+    id: c8fb5bb4-afb7-45ce-80c7-b3ef688102a6
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD Insight 3 2008 Financial Crisis Recovery Map
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 41400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Creates interactive scatter plot comparing countries' pre-pandemic
+      happiness rankings (2019) against pandemic impact severity across five wellbeing
+      metrics, colored by economic tier with trend line. Finds weak negative correlation
+      (-0.033).
+    height: 1000
+    id: cba60455-3095-4b4d-af5b-8900626b3730
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: COVID Chart 7 Scatter Pre-pandemic Happiness vs Impact
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 12000
+    y: 4200
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates an animated choropleth map showing global happiness rankings\
+      \ (1\u2013217) across 2000\u20132026. Features play/pause controls and a year\
+      \ slider to visualize how countries' happiness standings change over time."
+    height: 1000
+    id: cff1953b-da98-4c62-a761-b1172eb85644
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Map 2 \u2013 Happiness Rank (Animated)"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 4400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: 'Outlines 7 key analytical themes examining global socioeconomic
+      trends from 2000-2026: comparing winners/losers, GDP vs development decoupling,
+      crisis impacts (financial & COVID), Africa''s inequality, post-Soviet recovery,
+      and happiness-wealth misalignment.'
+    height: 1000
+    id: d0cf3545-d829-473d-b521-ef2085a478eb
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: markdown_block
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 0
+    y: 16900
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Scatter plot comparing crisis impact scores across four economic\
+      \ development tiers (High Income, Upper-Middle, Lower-Middle, Low Income). Includes\
+      \ jittered points for readability, dashed mean lines per tier, and labeled outlier\
+      \ countries with scores \u22653."
+    height: 1000
+    id: d3a6159a-1fd7-447b-ab07-368497504525
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Chart 6 \u2013 Crisis Impact vs Economic Tier Scatter"
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 8400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates interactive trend charts tracking Happiness Rank and Life\
+      \ Expectancy Rank (2017\u20132023) for the 10 countries most impacted by COVID-19,\
+      \ with pandemic shading to highlight 2020\u20132021 disruptions."
+    height: 1000
+    id: d52feecf-beef-4e4c-8c3b-9da890bc1a7d
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: COVID Charts 4-5 Trend Line Charts
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 8000
+    y: 4200
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Analyzes global country rankings (2000\u20132026) across 11 metrics\
+      \ to identify most improved & most declined nations. Computes composite improvement\
+      \ scores per country, identifies top 20 improvers (Azerbaijan: +26.9, Armenia:\
+      \ +26.5) and top 10 decliners (Venezuela: -23.2), and lists top 5 per-metric\
+      \ improvers by region and income tier."
+    height: 1000
+    id: dabaf8c8-cb99-4dbc-9de3-72fb9e1ac1fc
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Most Improved Data Loading and Improvement Computation
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 0
+    y: 11400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Creates four interactive Plotly charts analyzing global country\
+      \ rankings changes (2000\u20132026): top 20 most-improved horizontal bar chart;\
+      \ GDP per capita dumbbell chart showing baseline vs 2026 ranks; heatmap of 20\
+      \ countries across 11 development metrics; and top 10 declining countries bar\
+      \ chart."
+    height: 1000
+    id: e0d9fda5-5142-42b0-9d0a-caeda09d0b16
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Most Improved Charts 1 to 4
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 4000
+    y: 11400
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Displays a COVID-19 regional summary chart or dashboard section comparing
+      case trends and metrics across geographic regions.
+    height: 1000
+    id: e9c559cf-bc1d-4b1e-b042-c5b27b7067ce
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: MD COVID Chart 6 Regional Summary
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 4
+    variables: null
+    width: 1600
+    x: 10000
+    y: 5600
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Visualizes GDP per capita rank trends (2005\u20132015) for the top\
+      \ 10 most economically impacted countries as individual trend lines, with a\
+      \ vertical marker highlighting the 2008 financial crisis. Inverted Y-axis shows\
+      \ rank 1 (best) at top; upward movement indicates improved ranking."
+    height: 1000
+    id: ee60eddf-1e71-452b-b012-c1534da64206
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: "Chart 4 \u2013 GDP Rank Trend Line Chart (Top 10)"
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 5600
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: Creates an interactive heatmap showing how 20 countries most impacted
+      by COVID-19 experienced rank changes across 5 global metrics (happiness, life
+      expectancy, human development, peace, corruption) comparing 2020 vs 2019 baseline.
+      Green indicates improvement; red indicates worsening ranks.
+    height: 1000
+    id: fe5444db-5a25-4d0d-8f6e-407e1f1d5276
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: COVID Chart 3 Heatmap Rank Changes
+    parent_id: null
+    properties: {}
+    status: 1
+    type: 1
+    variables: null
+    width: 1600
+    x: 6000
+    y: 4200
+  - auto_size: false
+    canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    compute_settings: null
+    description: "Calculates how severely each country was affected by the 2008\u2013\
+      2009 financial crisis by comparing changes in GDP, happiness, development, corruption,\
+      \ and democracy rankings. Identifies and ranks the top 30 most-impacted nations\
+      \ for recovery analysis."
+    height: 1000
+    id: ffd7e08d-4972-4375-a871-d97e50ca162a
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    name: Compute Crisis Impact & Recovery
+    parent_id: null
+    properties: {}
+    status: 3
+    type: 1
+    variables: null
+    width: 1600
+    x: 2000
+    y: 0
+  canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+  edges:
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 063fe5ba-0d26-4e8e-9245-216018c3475f
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: fe5444db-5a25-4d0d-8f6e-407e1f1d5276
+    target: d52feecf-beef-4e4c-8c3b-9da890bc1a7d
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 0641367f-7636-416d-b97a-57cb20a0edc1
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: dabaf8c8-cb99-4dbc-9de3-72fb9e1ac1fc
+    target: 6a4c85d9-b5a0-43cd-a58f-b1157062bec9
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 08d74d16-1a44-4127-96f7-180044d84e7d
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: cba60455-3095-4b4d-af5b-8900626b3730
+    target: 99ea03f9-19c0-4d9d-bfe5-50a72f6c3e9b
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 0a856e64-fcc2-4f5d-84ae-f689ef59d7a7
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 7abe04fc-ea1c-4f99-81db-75763c75fe49
+    target: 4485c824-b88f-4005-8d1a-5f51bc681d6f
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 166cfa4a-b8ab-4a2e-8099-00681c5138e9
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: fe5444db-5a25-4d0d-8f6e-407e1f1d5276
+    target: 86d2ad4b-f404-44b2-a2c3-2e7289c97e75
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 2364530f-c208-4d58-b510-fb9943de076c
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ac70ce1f-fe50-45f5-9df8-f2abcbe78397
+    target: cba60455-3095-4b4d-af5b-8900626b3730
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 23ed0c75-cc17-408e-8cfb-b1b44062a6a0
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 7abe04fc-ea1c-4f99-81db-75763c75fe49
+    target: b17e5564-a741-4cce-92d1-a3a41f66fd62
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 36706e0a-25b6-43ca-9dec-b6bdabf8ad13
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ae971e50-b6a9-47d2-b32b-b8d79a754e65
+    target: 65de6fb6-cbbf-4ab8-ae0c-1b7fc7d16119
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 3a6ca57d-ef53-4f90-8b19-d6d5fee53ccf
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ae971e50-b6a9-47d2-b32b-b8d79a754e65
+    target: d3a6159a-1fd7-447b-ab07-368497504525
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 3b992e06-f9d2-4178-b719-e0b9ab02b625
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ae971e50-b6a9-47d2-b32b-b8d79a754e65
+    target: 3a5a0bfb-ed49-43ce-a357-b83c984de499
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 4de1b861-2e5b-4982-ad3d-10986d461e06
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ac70ce1f-fe50-45f5-9df8-f2abcbe78397
+    target: 6e397265-5d39-45ec-b548-049440769d89
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 564ea44a-9b30-4c0b-90d7-effb47c6af63
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: dabaf8c8-cb99-4dbc-9de3-72fb9e1ac1fc
+    target: 067e2276-3fe6-41f1-a925-99645d097764
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 5fafe3b7-8454-4bbf-9f5b-662c074996ff
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: c23cd2a4-ce63-4674-8822-ad11a1d1f8ef
+    target: 801aca45-e33b-4ae0-9121-788ee17142eb
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 7f612fef-afb1-4855-9697-17bbc700ffea
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 090faa49-9ab5-413a-9c15-b582ea2b7b0a
+    target: 2777e848-9356-441e-a5c2-660770b24db2
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 83a0af3b-82e3-4270-8c3c-bb1b28254c36
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ae971e50-b6a9-47d2-b32b-b8d79a754e65
+    target: bf00cc94-40a6-4f56-903b-adbf4c73fc5d
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 83c05d99-a8e1-48a9-9c71-eb371c4288e5
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ae971e50-b6a9-47d2-b32b-b8d79a754e65
+    target: ee60eddf-1e71-452b-b012-c1534da64206
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 875fa581-859e-403b-91fa-eee5ca3838ea
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 304e0c75-d135-419d-846d-b25bff5d4042
+    target: 7fbe0cb2-9727-4d38-b4db-ebdd93b0cd56
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: 9811a318-e0d6-4eec-aa58-00a4a36cdfa8
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 2777e848-9356-441e-a5c2-660770b24db2
+    target: d0cf3545-d829-473d-b521-ef2085a478eb
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: a5cf0193-ca3a-479c-a144-8fcadc45fade
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 1b8933f0-620c-4c21-a208-b17abc2cb2af
+    target: 304e0c75-d135-419d-846d-b25bff5d4042
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: abc2e361-9ec9-4b78-98d2-214a4685a8e9
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ae971e50-b6a9-47d2-b32b-b8d79a754e65
+    target: 157a7038-e7e9-4ada-a191-5cc6d3c3c727
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: b622dd4b-b0b2-4eea-9ffc-677973cbd6ce
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 7abe04fc-ea1c-4f99-81db-75763c75fe49
+    target: cff1953b-da98-4c62-a761-b1172eb85644
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: bda39ced-316f-4d7c-bfb6-4d616591000e
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: d52feecf-beef-4e4c-8c3b-9da890bc1a7d
+    target: ac70ce1f-fe50-45f5-9df8-f2abcbe78397
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: c2899ca6-91c7-4573-a51b-1af335a21aea
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: a4c16a39-7850-4825-b6ce-b7c81cf767eb
+    target: ffd7e08d-4972-4375-a871-d97e50ca162a
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: c4c33124-7d29-4da9-90ac-307e14b8eadf
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 6a4c85d9-b5a0-43cd-a58f-b1157062bec9
+    target: e0d9fda5-5142-42b0-9d0a-caeda09d0b16
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: ccfdf27c-5985-40a2-8d9a-cebf78c266c9
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: d52feecf-beef-4e4c-8c3b-9da890bc1a7d
+    target: e9c559cf-bc1d-4b1e-b042-c5b27b7067ce
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: d0af53f1-8d8b-4ce9-8d11-72d375c111d6
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: a4c16a39-7850-4825-b6ce-b7c81cf767eb
+    target: 1b8933f0-620c-4c21-a208-b17abc2cb2af
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: d1939914-51c5-46e5-988c-9bab52f56da7
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: ffd7e08d-4972-4375-a871-d97e50ca162a
+    target: ae971e50-b6a9-47d2-b32b-b8d79a754e65
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: db51765e-2b89-4886-b204-46e708488b65
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: e0d9fda5-5142-42b0-9d0a-caeda09d0b16
+    target: c23cd2a4-ce63-4674-8822-ad11a1d1f8ef
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: dc1bda1d-db17-4750-96ba-a0dabfe5839d
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 1b8933f0-620c-4c21-a208-b17abc2cb2af
+    target: 38ea2a40-07c6-4762-9e42-e0c90436e9eb
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: dda733be-39aa-4e44-b8a5-79580082eed8
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 090faa49-9ab5-413a-9c15-b582ea2b7b0a
+    target: 9e83398e-b3bb-47bb-aa5a-65dbd9fbdb83
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: e1ab4ec2-863b-473e-80df-b414db73df59
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 304e0c75-d135-419d-846d-b25bff5d4042
+    target: fe5444db-5a25-4d0d-8f6e-407e1f1d5276
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: e2889c72-0aec-4cf6-ba5f-5bfb2be72996
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: e0d9fda5-5142-42b0-9d0a-caeda09d0b16
+    target: 23e81987-be82-4fad-945b-fe25b40cbfd6
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: e786b9ef-23a4-4845-b0ac-31704ae755d0
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 6a4c85d9-b5a0-43cd-a58f-b1157062bec9
+    target: c2f429ec-797a-4b57-adbe-c1092912a16d
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: f45b3fa7-b255-421b-a832-9d2e7b8ef913
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: c23cd2a4-ce63-4674-8822-ad11a1d1f8ef
+    target: 7f04bc63-d742-4046-9bee-a667311cb489
+  - canvas_id: d97f2a1a-20ee-464a-9933-b004e1469e32
+    id: fd8e4311-9b13-4e00-8c9e-f85b55ecbf92
+    layer_id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+    source: 7abe04fc-ea1c-4f99-81db-75763c75fe49
+    target: 7630bba3-cc87-4621-8eb9-5c5811d503ea
+  id: 117bd7d9-b692-4c65-9765-2b811a2d198e
+  name: Global Rankings Impact Analysis
+  type: 1
+assets: []
